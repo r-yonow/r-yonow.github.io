@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>总攻渣攻淡漠万人迷攻_原创角色设定_耽美创作素材与人物解析</title>
+<meta name="description" content="总攻渣攻淡漠万人迷攻角色设定站，收录相关人物档案、类型解析、创作指南与作品合辑，提供可参考的原创素材与写作灵感。">
+<meta name="keywords" content="总攻,渣攻,淡漠万人迷攻,耽美人物设定,原创角色,写作素材">
+<meta name="author" content="墨澜设定馆">
+<meta property="og:title" content="总攻渣攻淡漠万人迷攻_原创角色设定_耽美创作素材与人物解析">
+<meta property="og:description" content="总攻渣攻淡漠万人迷攻角色设定站，收录相关人物档案、类型解析、创作指南与作品合辑。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#141821;
+  --ink-2:#2b3245;
+  --muted:#5d6577;
+  --paper:#f4f6fb;
+  --card:#ffffff;
+  --primary:#5b3df5;
+  --primary-2:#7c5cff;
+  --accent:#e8487f;
+  --teal:#12a89b;
+  --line:#dde2ee;
+  --shadow:0 10px 34px rgba(28,22,72,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.42vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.3;letter-spacing:.01em;margin:0 0 .5em}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--primary-2);outline-offset:3px;border-radius:6px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,246,251,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem clamp(1rem,4vw,2rem);
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  font-size:clamp(1.05rem,2.4vw,1.35rem);font-weight:800;letter-spacing:.06em;
+  background:linear-gradient(92deg,var(--primary),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.logo small{display:block;font-size:.6rem;letter-spacing:.28em;color:var(--muted);font-weight:600;-webkit-text-fill-color:var(--muted)}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .8rem;color:var(--ink-2);
+}
+.nav{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .75rem;border-radius:10px;font-size:.93rem;color:var(--ink-2);
+  transition:background .2s,color .2s;font-weight:600;
+}
+.nav a:hover,.nav a:focus-visible{background:#e8e6ff;color:var(--primary)}
+.nav a.active{background:var(--primary);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 460px at 12% -10%,rgba(124,92,255,.28),transparent 60%),
+    radial-gradient(720px 420px at 92% 8%,rgba(232,72,127,.22),transparent 62%),
+    linear-gradient(160deg,#191d2c,#28203f 62%,#1c2437);
+  color:#eef0f8;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:52px 52px;pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;max-width:1180px;margin:0 auto;
+  padding:clamp(3rem,9vw,6rem) clamp(1rem,4vw,2rem) clamp(2.6rem,7vw,4.4rem);
+  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+  gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.badge{
+  display:inline-block;font-size:.76rem;letter-spacing:.18em;font-weight:700;
+  padding:.35rem .8rem;border-radius:999px;
+  background:rgba(124,92,255,.22);border:1px solid rgba(140,116,255,.5);color:#cfc6ff;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.6vw,2.9rem);margin:1rem 0 .8rem;color:#fff;
+  font-weight:800;
+}
+.hero h1 em{font-style:normal;color:#b9a6ff}
+.hero-lead{color:#c3c8da;max-width:52ch;font-size:1.02rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;
+  padding:.72rem 1.35rem;font-weight:700;font-size:.95rem;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:linear-gradient(96deg,var(--primary),var(--accent));color:#fff;box-shadow:0 10px 26px rgba(91,61,245,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(232,72,127,.36)}
+.btn-ghost{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.28);color:#e9ebf5}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-figure{border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.16);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.8rem}
+.stat{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:.85rem 1rem}
+.stat b{display:block;font-size:1.35rem;color:#fff}
+.stat span{font-size:.8rem;color:#aeb6cc}
+
+/* Sections */
+main{display:block}
+.section{max-width:1180px;margin:0 auto;padding:clamp(2.4rem,6vw,4.2rem) clamp(1rem,4vw,2rem)}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.eyebrow{font-size:.78rem;letter-spacing:.2em;font-weight:700;color:var(--primary);text-transform:uppercase}
+.section h2{font-size:clamp(1.4rem,3vw,2rem);margin:.35rem 0 .5rem}
+.section-head p{color:var(--muted);margin:0}
+
+/* Filter chips */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.15rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  background:#f0f2fa;border:1px solid transparent;border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;font-weight:700;color:var(--ink-2);
+  transition:.2s;
+}
+.chip:hover{background:#e5e1ff;color:var(--primary)}
+.chip.active{background:var(--primary);color:#fff;box-shadow:0 6px 16px rgba(91,61,245,.32)}
+.search-box{display:flex;gap:.5rem;align-items:center}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.55rem .85rem;
+  background:#fbfcff;min-width:min(56vw,220px);font-size:.9rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--primary-2);background:#fff}
+.count-hint{font-size:.82rem;color:var(--muted)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 6px 20px rgba(28,22,72,.06);
+  display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 18px 40px rgba(41,26,120,.14);border-color:#c9beff}
+.card-media{position:relative;overflow:hidden;background:#e9ecf6}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(20,24,33,.78);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.25rem .6rem;border-radius:8px;letter-spacing:.06em;
+  backdrop-filter:blur(4px);
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;margin-bottom:.4rem}
+.card-body p{font-size:.9rem;color:var(--muted);margin-bottom:.9rem}
+.card-meta{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:.9rem}
+.mini{font-size:.74rem;background:#f0f2fa;color:var(--ink-2);padding:.2rem .55rem;border-radius:6px;font-weight:600}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.7rem;border-top:1px dashed var(--line);padding-top:.8rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;border-radius:10px;padding:.35rem .7rem;font-size:.82rem;color:var(--ink-2);
+  transition:.2s;font-weight:600;
+}
+.icon-btn:hover{border-color:var(--primary-2);color:var(--primary)}
+.icon-btn.liked{background:#ffe9f1;border-color:#ffb7cd;color:#d62a63}
+.icon-btn.saved{background:#e8e5ff;border-color:#b7a8ff;color:var(--primary)}
+.link-btn{margin-left:auto;color:var(--primary);font-weight:700;font-size:.85rem}
+.link-btn:hover{text-decoration:underline}
+
+.empty{
+  display:none;text-align:center;padding:2.6rem 1rem;color:var(--muted);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* Type analysis */
+.type-list{display:grid;gap:1rem;grid-template-columns:repeat(3,minmax(0,1fr))}
+.type-card{
+  background:linear-gradient(180deg,#ffffff,#f7f8ff);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  box-shadow:0 6px 18px rgba(28,22,72,.05);position:relative;overflow:hidden;
+}
+.type-card::before{
+  content:"";position:absolute;inset:0 0 auto 0;height:4px;
+  background:linear-gradient(90deg,var(--primary),var(--accent));
+}
+.type-card h3{font-size:1.08rem;margin-top:.4rem}
+.type-card p{font-size:.9rem;color:var(--muted)}
+.type-card .key{font-size:.78rem;color:var(--teal);font-weight:700;letter-spacing:.06em}
+
+/* Flow timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid #d8d2ff;display:grid;gap:1.5rem}
+.timeline li{list-style:none;position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-1.98rem;top:.5rem;width:12px;height:12px;
+  border-radius:50%;background:var(--primary);box-shadow:0 0 0 4px rgba(91,61,245,.16);
+}
+.timeline h4{margin:0 0 .25rem;font-size:1rem}
+.timeline p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* Guide / two column */
+.split{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(1.4rem,4vw,2.6rem);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split figure img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.checklist li{display:flex;gap:.65rem;font-size:.93rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✦";color:var(--accent);font-weight:800;flex:0 0 auto;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-weight:700;color:var(--ink);font-size:.98rem;
+}
+.faq-q:hover{background:#f6f5ff}
+.faq-q span.plus{color:var(--primary);font-size:1.2rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q span.plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.15rem}
+.faq-a p{font-size:.92rem;color:var(--muted);padding-bottom:1rem;margin:0}
+.faq-item.open .faq-a{max-height:420px}
+
+/* Quotes / band */
+.band{
+  background:linear-gradient(120deg,#1c2135,#2c2348 55%,#3a2450);
+  color:#eef0f8;border-radius:22px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem;
+}
+.band blockquote{margin:0;border-left:3px solid rgba(232,72,127,.75);padding-left:1rem}
+.band blockquote p{font-size:.94rem;color:#c9cee2;margin:0 0 .5rem}
+.band cite{font-style:normal;font-size:.8rem;color:#9aa3bd}
+
+/* Footer */
+.site-footer{background:#12151f;color:#aab1c6;margin-top:2rem}
+.footer-inner{max-width:1180px;margin:0 auto;padding:clamp(2rem,5vw,3rem) clamp(1rem,4vw,2rem);display:grid;gap:1.6rem;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr))}
+.site-footer h3{color:#fff;font-size:1rem}
+.site-footer a{color:#aab1c6;transition:color .2s}
+.site-footer a:hover{color:#c3b4ff}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.9rem}
+.footer-bottom{border-top:1px solid #242a3a;padding:1rem clamp(1rem,4vw,2rem);text-align:center;font-size:.82rem;color:#78809a}
+
+/* Toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:120;
+  box-shadow:0 12px 30px rgba(0,0,0,.32);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 10px 26px rgba(91,61,245,.4);opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3,.type-list,.band{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-inner{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    width:100%;flex-direction:column;gap:.15rem;margin-left:0;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav.open{max-height:420px;padding-top:.5rem}
+  .nav a{padding:.6rem .8rem}
+  .grid-3,.grid-2,.type-list,.split,.band{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box input{min-width:0;width:100%}
+  .footer-inner{grid-template-columns:1fr}
+  .band{text-align:left}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="总攻渣攻淡漠万人迷攻 首页">
+      总攻渣攻淡漠万人迷攻
+      <small>ORIGINAL CHARACTER ARCHIVE</small>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#archive">人物档案</a>
+      <a href="#types">类型解析</a>
+      <a href="#guide">创作指南</a>
+      <a href="#works">作品合辑</a>
+      <a href="#faq">常见问题</a>
+      <a href="#footer">关于</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="badge">角色设定 · 原创素材库</span>
+        <h1>总攻渣攻淡漠万人迷攻：<em>冰冷掌控感</em>的人物塑造手册</h1>
+        <p class="hero-lead">从“总攻”的掌控力到“渣攻”的疏离感，再到“淡漠万人迷攻”那种拒人千里却让人甘愿靠近的矛盾气韵，我们把这类角色的性格骨架、行为逻辑与情感节奏拆开来看，附上可直接借用的原创人物档案与场景素材。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#archive">查看人物档案 →</a>
+          <a class="btn btn-ghost" href="#guide">进入创作指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>36</b><span>原创角色设定</span></div>
+          <div class="stat"><b>5</b><span>性格维度拆解</span></div>
+          <div class="stat"><b>120+</b><span>场景与对白片段</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="夜色中城市高楼的冷色调光影，象征总攻渣攻淡漠万人迷攻人物的冷峻掌控气质" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="archive">
+    <div class="section-head">
+      <span class="eyebrow">Character Files</span>
+      <h2>总攻渣攻淡漠万人迷攻 · 人物档案库</h2>
+      <p>以下档案均围绕“总攻”“渣攻”“淡漠万人迷攻”三种气质叠加而成：对局面绝对掌控，对感情保持距离，被无数人追捧却始终不动声色。可按标签筛选，也可直接搜索姓名或关键词。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="chips" role="group" aria-label="标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="总攻">总攻</button>
+        <button class="chip" data-filter="渣攻">渣攻</button>
+        <button class="chip" data-filter="淡漠万人迷攻">淡漠万人迷攻</button>
+        <button class="chip" data-filter="掌控">掌控型</button>
+      </div>
+      <div class="search-box">
+        <label for="searchInput" class="count-hint">搜索</label>
+        <input id="searchInput" type="search" placeholder="输入姓名或特质，如 沈砚、淡漠" autocomplete="off">
+      </div>
+      <span class="count-hint" id="countHint" aria-live="polite">共 6 份档案</span>
+    </div>
+
+    <div class="grid grid-3" id="cardGrid">
+
+      <article class="card" data-tags="总攻 掌控 淡漠万人迷攻" data-keywords="沈砚 淡漠 掌权 万人迷 总攻">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=80" alt="雨夜窗前侧影，表现淡漠万人迷攻角色的冷静与距离感" loading="lazy" width="800" height="500">
+          <span class="tag">总攻 / 淡漠</span>
+        </div>
+        <div class="card-body">
+          <h3>沈砚 · 沉默的掌控者</h3>
+          <p>会议桌上从不高声，却能让所有人跟着他的节奏走。他对示好者一律礼貌而疏离，被同僚私下称作“最不动心的总攻”。</p>
+          <div class="card-meta">
+            <span class="mini">掌控型</span><span class="mini">低情绪波动</span><span class="mini">礼貌性冷漠</span>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">428</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <a class="link-btn" href="#works">相关片段 →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="渣攻 淡漠万人迷攻" data-keywords="顾迟 渣攻 暧昧 万人迷">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=800&q=80" alt="冷色调男性侧脸肖像，对应渣攻型淡漠万人迷攻人物气质" loading="lazy" width="800" height="500">
+          <span class="tag">渣攻</span>
+        </div>
+        <div class="card-body">
+          <h3>顾迟 · 不承诺的温柔</h3>
+          <p>他会记得你所有的偏好，也会在关键时刻抽身。渣攻的标签之下，是一种精确到滴水不漏的距离管理。</p>
+          <div class="card-meta">
+            <span class="mini">高情商</span><span class="mini">拒绝定义</span><span class="mini">情感止损</span>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">512</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <a class="link-btn" href="#works">相关片段 →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="总攻 掌控" data-keywords="季屿 总攻 掌控 强势">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80" alt="会议室中独自站立的身影，象征总攻角色的场面掌控力" loading="lazy" width="800" height="500">
+          <span class="tag">总攻 / 掌控</span>
+        </div>
+        <div class="card-body">
+          <h3>季屿 · 局面永远在他手里</h3>
+          <p>谈判、人事、危机处理，他习惯把变量提前收拢。感情里同样如此，对方以为是自己主动，其实每一步都在他的预设中。</p>
+          <div class="card-meta">
+            <span class="mini">战略型</span><span class="mini">提前布局</span><span class="mini">强势</span>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">376</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <a class="link-btn" href="#works">相关片段 →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="淡漠万人迷攻 渣攻" data-keywords="岑舟 淡漠 万人迷 疏离">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=800&q=80" alt="冷白建筑几何阴影，呼应淡漠万人迷攻人物的疏离与洁癖美" loading="lazy" width="800" height="500">
+          <span class="tag">淡漠万人迷攻</span>
+        </div>
+        <div class="card-body">
+          <h3>岑舟 · 万人追逐的空白</h3>
+          <p>他的眼神落在谁身上，谁就会心跳失控，但他本人似乎从未真正看过任何人。淡漠不是冷酷，而是不参与。</p>
+          <div class="card-meta">
+            <span class="mini">无意识吸引</span><span class="mini">情感旁观者</span><span class="mini">疏离</span>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">689</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <a class="link-btn" href="#works">相关片段 →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="总攻 渣攻" data-keywords="裴昭 总攻 渣攻 双面">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=800&q=80" alt="暗色室内灯光下的桌面场景，映照总攻渣攻人物双面性格" loading="lazy" width="800" height="500">
+          <span class="tag">总攻 / 渣攻</span>
+        </div>
+        <div class="card-body">
+          <h3>裴昭 · 双面协议</h3>
+          <p>白天的他是滴水不漏的总攻，深夜的他是从不回头的渣攻。两副面孔共用一套冷静逻辑：不需要解释，也不需要被理解。</p>
+          <div class="card-meta">
+            <span class="mini">双面</span><span class="mini">不解释</span><span class="mini">自我优先</span>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">441</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <a class="link-btn" href="#works">相关片段 →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="淡漠万人迷攻 掌控" data-keywords="宋清让 淡漠 万人迷 掌控 优雅">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?auto=format&fit=crop&w=800&q=80" alt="人物逆光剪影，体现淡漠万人迷攻角色的优雅与距离" loading="lazy" width="800" height="500">
+          <span class="tag">淡漠万人迷攻</span>
+        </div>
+        <div class="card-body">
+          <h3>宋清让 · 优雅的距离</h3>
+          <p>他把淡漠做成了一种修养：不拒绝、不承诺、不主动，却让每一个靠近的人自觉守规矩。掌控力藏在礼貌里。</p>
+          <div class="card-meta">
+            <span class="mini">优雅</span><span class="mini">礼貌性掌控</span><span class="mini">万人迷</span>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">503</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <a class="link-btn" href="#works">相关片段 →</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <p class="empty" id="emptyState">没有匹配的档案，试试“淡漠”“渣攻”或清空搜索。</p>
+  </section>
+
+  <section class="section" id="types">
+    <div class="section-head">
+      <span class="eyebrow">Type Analysis</span>
+      <h2>三类气质的关键差异：总攻、渣攻与淡漠万人迷攻</h2>
+      <p>很多人把这三者混为一谈，其实它们的发力点完全不同：一个靠控制局面，一个靠控制关系，一个靠控制情绪流动。理解了差别，人物才不会写成同一种“冷脸”。</p>
+    </div>
+
+    <div class="type-list">
+      <article class="type-card">
+        <span class="key">POWER · 掌控力</span>
+        <h3>总攻：让别人习惯服从</h3>
+        <p>总攻的核心不是强势表情，而是可被验证的可靠。他做决策、担责任、收拾残局，久而久之，周围的人不需要被压迫也会自动跟随。写作时多给“他先一步完成安排”的细节，比反复写他冷笑更有效。</p>
+      </article>
+      <article class="type-card">
+        <span class="key">DISTANCE · 关系边界</span>
+        <h3>渣攻：把情感做成可控成本</h3>
+        <p>渣攻的魅力在于精准的给予和精准的收回。他清楚什么时候递外套、什么时候转身离场，让依赖在形成之前就被切断。切记：渣不是愚蠢，而是选择性忽视；他的每次温柔都应该有算计的痕迹。</p>
+      </article>
+      <article class="type-card">
+        <span class="key">AURA · 气场外溢</span>
+        <h3>淡漠万人迷攻：无意识吸引</h3>
+        <p>他并没有意图吸引任何人，但众人仍前赴后继。淡漠是一种不在场的在场感：他在听，却没走心；他在场，却像随时能离开。写这类角色，最好用旁观者视角来呈现他造成的骚动。</p>
+      </article>
+      <article class="type-card">
+        <span class="key">TONE · 语调与节奏</span>
+        <h3>三者的说话方式</h3>
+        <p>总攻句短、结论先行；渣攻话软、留足歧义；淡漠万人迷攻则多用陈述句，不带情绪起落。对白里少用感叹号，用停顿和留白，读者会自己补出压迫感。</p>
+      </article>
+      <article class="type-card">
+        <span class="key">RISK · 写作风险</span>
+        <h3>容易写崩的三个地方</h3>
+        <p>一是把冷淡写成无礼；二是让渣攻突然毫无预警地深情；三是给淡漠角色安排过多内心独白。保持信息差，用旁人的反应来映照他的气场，人物才会立得住。</p>
+      </article>
+      <article class="type-card">
+        <span class="key">ARC · 弧线设计</span>
+        <h3>从不动心到松动的节奏</h3>
+        <p>总攻的松动应来自“第一次判断失误”，渣攻的松动应来自“第一次不计成本”，淡漠万人迷攻的松动应来自“第一次主动记住某个人”。三种弧线对应三种美学，不可混用。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="split">
+      <div>
+        <span class="eyebrow">Writing Guide</span>
+        <h2>如何写出令人信服的总攻渣攻淡漠万人迷攻</h2>
+        <p>很多初写者会把这类人物写成一块没有温度的石头，读者看完只觉得不讨喜。真正的做法，是把“冷”写出层次：冷得有礼貌、冷得有分寸、冷得有让人无从辩驳的逻辑。</p>
+        <p>把握以下六个要点，人物会从“设定说明”变成“活人”。</p>
+        <ul class="checklist">
+          <li><strong>先给权力，再给冷漠。</strong>他必须先具备被信任的能力，淡漠才显得有重量。</li>
+          <li><strong>用一次失误暴露人性。</strong>淡漠不是绝对的，一次计算偏差比十句心里话更动人。</li>
+          <li><strong>让他节制地表达善意。</strong>一句“你穿少了”胜过三页情话，但要配上下一次他依旧不解释。</li>
+          <li><strong>用旁人的视角制造压迫感。</strong>主角不必自述强势，让配角替他说。</li>
+          <li><strong>给一段可回收的软肋。</strong>软肋不必被解决，只要被看见，就足够支撑整条弧线。</li>
+          <li><strong>对白里留白。</strong>少用情绪副词，让沉默承担情绪，读者的想象会更强。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80" alt="清晨湖面薄雾的冷色调风景，对应总攻渣攻淡漠万人迷攻创作指南的冷静氛围" loading="lazy" width="800" height="640">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="works">
+    <div class="section-head">
+      <span class="eyebrow">Scene Library</span>
+      <h2>场景与对白片段合辑</h2>
+      <p>这些片段可以当作写作起手式：先写环境，再写动作，最后才给一句话。淡漠与掌控往往藏在动作的先后顺序里。</p>
+    </div>
+
+    <div class="grid grid-2">
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80" alt="安静的办公室内景，适合表现总攻角色的决策场景" loading="lazy" width="800" height="500">
+          <span class="tag">场景 · 会议室</span>
+        </div>
+        <div class="card-body">
+          <h3>“先坐下，等我说完。”</h3>
+          <p>他不抬眼看人，只把文件往前推了推。争论在第三句就停了。总攻的声望不是靠音量，而是靠所有人都相信：让他说完，事情会有结果。</p>
+          <div class="card-meta"><span class="mini">总攻</span><span class="mini">掌控</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="黄昏街道的冷灰调照片，呈现渣攻角色的疏离告别氛围" loading="lazy" width="800" height="500">
+          <span class="tag">场景 · 街口</span>
+        </div>
+        <div class="card-body">
+          <h3>“送到这儿吧，明天你还要早起。”</h3>
+          <p>他把关心说得很自然，然后在对方开口之前先转身上车。渣攻的准确在于：他给的温柔永远刚好够一次心跳，绝不延续到第二天。</p>
+          <div class="card-meta"><span class="mini">渣攻</span><span class="mini">边界感</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="夜晚城市灯光，象征淡漠万人迷攻角色被追逐却无动于衷" loading="lazy" width="800" height="500">
+          <span class="tag">场景 · 聚会</span>
+        </div>
+        <div class="card-body">
+          <h3>“你们聊，我随意。”</h3>
+          <p>他站在窗边，酒杯始终没满过一半。有人围过来，有人退开，他都在笑，但没人确认那是不是真的笑。淡漠万人迷攻的高明处在于，他自己从不主动制造热闹。</p>
+          <div class="card-meta"><span class="mini">淡漠万人迷攻</span><span class="mini">旁观点</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="夜色中的公路车灯画面，对应总攻角色的长途掌控叙事" loading="lazy" width="800" height="500">
+          <span class="tag">场景 · 深夜</span>
+        </div>
+        <div class="card-body">
+          <h3>“你睡，到了我叫你。”</h3>
+          <p>他不解释为什么绕了远路。总攻的温柔常以沉默呈现，带着不容拒绝的确定感。等对方醒来时，那些没说出口的部分已经成为事实。</p>
+          <div class="card-meta"><span class="mini">总攻</span><span class="mini">沉默</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="band">
+      <blockquote>
+        <p>“他的克制不是温柔，是他唯一愿意交给别人的东西。”</p>
+        <cite>—— 总攻人物档案批注</cite>
+      </blockquote>
+      <blockquote>
+        <p>“最残忍的不是离开，是在离开之前，把一切安排得让你无法责怪他的离开。”</p>
+        <cite>—— 渣攻弧线分析</cite>
+      </blockquote>
+      <blockquote>
+        <p>“他从没答应过任何人，但每个人都说自己离他最近。”</p>
+        <cite>—— 淡漠万人迷攻观察笔记</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>关于总攻渣攻淡漠万人迷攻的常见问题</h2>
+      <p>点击问题展开答案。这些问题来自创作者最常遇到的困惑。</p>
+    </div>
+
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">淡漠和冷漠有什么区别？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>冷漠是对他人的刻意否定，淡漠是情绪投入度的天然低值。淡漠万人迷攻不需要讨厌谁，他只是没有参与的意愿，因此更容易让周围的人误读。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么总攻一定要有“担责”的细节？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>因为总攻的说服力来自可验证的能力。如果只是说话不好听、态度强硬，那只是脾气大。真正让人服从的，是他在关键时刻能把事情扛下来。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">渣攻如何写得让读者不反感？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>关键在于让他的行为有完整的内在逻辑，而不是随机伤人。读者可以接受一个清醒的利己者，但难以接受一个无动机的反复无常者。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">淡漠万人迷攻的“万人迷”需要外貌描写吗？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>外貌只能占一小部分。更有效的是写他造成的连锁反应：谁为他改了日程，谁开始注意自己的措辞，谁在没得到回应的情况下仍然留下。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">这三类气质可以同时出现在一个人身上吗？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>可以，但要分层。通常是总攻提供外部权威，渣攻体现关系中的取舍，淡漠万人迷攻负责气场与吸引力。三者叠加时，建议每次只让其中一种在关键场景里主导。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何避免人物一味冷硬、失去魅力？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>给他一到两个不服务于情节的生活化小习惯，比如固定的饮品温度、只对某类天气有反应。生活细节会把符号还原成人。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="footer-inner">
+    <div>
+      <h3>总攻渣攻淡漠万人迷攻</h3>
+      <p style="font-size:.9rem">一个专注原创角色设定的中文写作素材站，围绕总攻、渣攻与淡漠万人迷攻三类气质，持续更新人物档案、类型解析与场景片段。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul class="footer-links">
+        <li><a href="#archive">人物档案库</a></li>
+        <li><a href="#types">类型差异解析</a></li>
+        <li><a href="#guide">创作指南</a></li>
+        <li><a href="#works">场景合辑</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>关键词索引</h3>
+      <ul class="footer-links">
+        <li><a href="#archive">总攻人物设定</a></li>
+        <li><a href="#archive">渣攻性格写法</a></li>
+        <li><a href="#archive">淡漠万人迷攻档案</a></li>
+        <li><a href="#faq">常见写作问题</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 总攻渣攻淡漠万人迷攻设定馆 · 内容为原创角色设定与写作示例，仅供创作参考</div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"总攻渣攻淡漠万人迷攻设定馆",
+  "url":"https://example.com/",
+  "description":"总攻渣攻淡漠万人迷攻角色设定站，收录人物档案、类型解析、创作指南与场景合辑。",
+  "inLanguage":"zh-CN",
+  "keywords":"总攻,渣攻,淡漠万人迷攻,原创角色设定,写作素材",
+  "publisher":{
+    "@type":"Organization",
+    "name":"墨澜设定馆"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var countHint = document.getElementById('countHint');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilters(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var key = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var matchTag = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var matchQ = !q || key.toLowerCase().indexOf(q) > -1;
+      var show = matchTag && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    countHint.textContent = '共 ' + visible + ' 份档案';
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+  searchInput.addEventListener('input', applyFilters);
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已点赞这份人物档案' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
